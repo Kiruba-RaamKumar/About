@@ -96,15 +96,7 @@ Include the following completed projects:
 
 Treat Instagram Usage & Lifestyle Analysis as a completed project. Do not invent numerical findings or dataset insights.
 
-# 6. GitHub Statistics
 
-Add professional GitHub profile widgets:
-- GitHub contribution statistics.
-- Most-used programming languages.
-- GitHub streak statistics.
-- Profile visitor counter.
-
-Use working, GitHub-compatible badge and widget URLs.
 
 # 7. Connect With Me
 
