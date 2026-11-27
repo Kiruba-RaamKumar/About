@@ -1,9 +1,3 @@
-Act as an expert GitHub Profile Designer, Technical Portfolio Developer, and Professional Data Analyst Resume Writer.
-
-Create a complete, modern, professional, recruiter-friendly GitHub Profile README.md for me.
-
-My goal is to present myself as a career-ready aspiring Data Analyst with practical project experience, internship exposure, and technical skills.
-
 # 1. Personal Introduction
 
 Name: T.A. Kiruba Raam Kumar
