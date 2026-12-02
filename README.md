@@ -95,6 +95,29 @@ Include the following completed projects:
   - Data-driven insights and recommendations.
 
 Treat Instagram Usage & Lifestyle Analysis as a completed project. Do not invent numerical findings or dataset insights.
+**6. Germany Automotive Production & Performance Analysis **
+
+Domain: Automotive Manufacturing Analytics
+
+Tools: Python, Pandas, Power BI, DAX, Excel
+
+Focus:
+
+Actual vs. target production analysis.
+
+Factory-wise production performance.
+
+Monthly production trends.
+
+Shift-wise manufacturing analysis.
+
+Machine-wise downtime analysis.
+
+City-wise production distribution.
+
+Production variance and target achievement.
+
+Project Workflow: Python for Data Cleaning and Preprocessing → Power BI for Data Modelling, DAX, KPI Development and Interactive Dashboard Creation.
 
 
 
