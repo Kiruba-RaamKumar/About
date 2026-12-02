@@ -95,7 +95,8 @@ Include the following completed projects:
   - Data-driven insights and recommendations.
 
 Treat Instagram Usage & Lifestyle Analysis as a completed project. Do not invent numerical findings or dataset insights.
-**6. Germany Automotive Production & Performance Analysis **
+
+**6. Germany Automotive Production & Performance Analysis**
 
 Domain: Automotive Manufacturing Analytics
 
